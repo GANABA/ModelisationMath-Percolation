@@ -1,0 +1,102 @@
+[
+  {
+    "densite": 0.45,
+    "n_simulations": 100,
+    "proba_percolation": 0.0,
+    "ecart_type_percolation": 0.0,
+    "brules_moyen": 1.09,
+    "brules_std": 3.2866244081123726,
+    "iterations_moyen": 0.88,
+    "iterations_std": 2.155365398256175
+  },
+  {
+    "densite": 0.48,
+    "n_simulations": 100,
+    "proba_percolation": 0.0,
+    "ecart_type_percolation": 0.0,
+    "brules_moyen": 1.18,
+    "brules_std": 3.1571506140822607,
+    "iterations_moyen": 0.85,
+    "iterations_std": 1.829617446353199
+  },
+  {
+    "densite": 0.51,
+    "n_simulations": 100,
+    "proba_percolation": 0.0,
+    "ecart_type_percolation": 0.0,
+    "brules_moyen": 1.07,
+    "brules_std": 2.2902183302034764,
+    "iterations_moyen": 0.87,
+    "iterations_std": 1.5076803374721048
+  },
+  {
+    "densite": 0.5399999999999999,
+    "n_simulations": 100,
+    "proba_percolation": 0.0,
+    "ecart_type_percolation": 0.0,
+    "brules_moyen": 1.77,
+    "brules_std": 3.3729957011535023,
+    "iterations_moyen": 1.33,
+    "iterations_std": 2.116860883478175
+  },
+  {
+    "densite": 0.5699999999999998,
+    "n_simulations": 100,
+    "proba_percolation": 0.0,
+    "ecart_type_percolation": 0.0,
+    "brules_moyen": 1.66,
+    "brules_std": 4.025468916784726,
+    "iterations_moyen": 1.23,
+    "iterations_std": 2.6901858671846446
+  },
+  {
+    "densite": 0.5999999999999999,
+    "n_simulations": 100,
+    "proba_percolation": 0.0,
+    "ecart_type_percolation": 0.0,
+    "brules_moyen": 3.11,
+    "brules_std": 4.84539988029884,
+    "iterations_moyen": 2.32,
+    "iterations_std": 3.3492685768686865
+  },
+  {
+    "densite": 0.6299999999999999,
+    "n_simulations": 100,
+    "proba_percolation": 0.0,
+    "ecart_type_percolation": 0.0,
+    "brules_moyen": 2.86,
+    "brules_std": 5.5839412604360374,
+    "iterations_moyen": 1.95,
+    "iterations_std": 3.3893214660164652
+  },
+  {
+    "densite": 0.6599999999999998,
+    "n_simulations": 100,
+    "proba_percolation": 0.0,
+    "ecart_type_percolation": 0.0,
+    "brules_moyen": 3.67,
+    "brules_std": 7.636825256610235,
+    "iterations_moyen": 2.49,
+    "iterations_std": 4.210688779760385
+  },
+  {
+    "densite": 0.6899999999999997,
+    "n_simulations": 100,
+    "proba_percolation": 0.0,
+    "ecart_type_percolation": 0.0,
+    "brules_moyen": 6.38,
+    "brules_std": 16.505017418954754,
+    "iterations_moyen": 3.61,
+    "iterations_std": 7.524486693456239
+  },
+  {
+    "densite": 0.7199999999999998,
+    "n_simulations": 100,
+    "proba_percolation": 0.0,
+    "ecart_type_percolation": 0.0,
+    "brules_moyen": 3.08,
+    "brules_std": 7.202332955369391,
+    "iterations_moyen": 2.07,
+    "iterations_std": 3.803301197643963
+  }
+]
